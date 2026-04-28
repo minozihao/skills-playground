@@ -28,9 +28,11 @@ npx skills add minozihao/skills-playground@frontend-development-pipeline -g -y
 
 ---
 
-## Required Skills
+## Required Skills and MCPs
 
 Install all prerequisite skills before running the pipeline:
+
+claude mcp add playwright npx @playwright/mcp@latest
 
 ```bash
 # Playwright MCP (for browser testing)
