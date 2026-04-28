@@ -18,7 +18,7 @@ npx skills add minozihao/skills-playground@frontend-development-pipeline -g -y
 | 2. 构建框架 | `nextjs-react-typescript` | 项目脚手架 |
 | 3. 样式主题 | `tailwind-theme-builder` + `shadcn` | Tailwind + 组件库初始化 |
 | 4. 表单/组件 | `shadcn` + `nextjs-react-typescript` | 表单设计与组件开发 |
-| 5. Best practices 走查 | `vercel-react-best-practices` + `simplify` | 性能、代码质量审查 |
+| 5. Best practices 走查 | `vercel-react-best-practices` | 性能、代码质量审查 |
 | 6. UI 走查 | `web-design-guidelines` | Web 界面规范审查 |
 | 7. 浏览器测试 | **Playwright MCP** `browser_navigate` + `browser_click` 等 | 打开浏览器交互测试 |
 | 8. Console/API 检查 | **Playwright MCP** `browser_console_messages` + `browser_network_requests` | 错误日志与 API 检查 |

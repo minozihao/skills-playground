@@ -1,6 +1,10 @@
 ---
 name: frontend-development-pipeline
-description: Execute a complete frontend project pipeline: UI design → scaffold → style/theme → form/components → best practices audit → UI audit → browser test → console/API check. Use when asked to "build a full frontend project", "run the pipeline", or "build end-to-end".
+description: >-
+  Execute a complete frontend project pipeline: UI design → scaffold →
+  style/theme → form/components → best practices audit → UI audit →
+  browser test → console/API check. Use when asked to "build a full
+  frontend project", "run the pipeline", or "build end-to-end".
 user-invocable: true
 metadata:
   author: custom
@@ -100,9 +104,9 @@ You are orchestrating a multi-phase frontend project pipeline. Execute each phas
 
 ---
 
-## Phase 5: Best Practices Audit (skills: vercel-react-best-practices + simplify)
+## Phase 5: Best Practices Audit (skill: vercel-react-best-practices)
 
-**Trigger**: Load `vercel-react-best-practices` and `simplify` skill instructions.
+**Trigger**: Load the `vercel-react-best-practices` skill instructions.
 
 **Goal**: Review and fix code quality and performance issues.
 
@@ -111,14 +115,10 @@ You are orchestrating a multi-phase frontend project pipeline. Execute each phas
    - React performance (re-renders, bundle size, memoization)
    - Next.js patterns (data fetching, caching, routing)
    - Code quality (component composition, hooks usage)
-2. Invoke the simplify skill to review:
-   - Code reuse and duplication
-   - Unnecessary complexity
-   - Efficiency improvements
-3. Fix all identified issues
-4. Output an audit report summarizing findings and fixes
+2. Fix all identified issues
+3. Output an audit report summarizing findings and fixes
 
-**Tools**: Read, Edit, Grep, Glob, Skill(vercel-react-best-practices), Skill(simplify)
+**Tools**: Read, Edit, Grep, Glob, Skill(vercel-react-best-practices)
 
 ---
 
